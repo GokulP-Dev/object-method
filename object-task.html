@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        const person ={
+            name   :"Anil",
+            age : 97,
+
+        greet: function()  {
+            return "Hello, my name is "+ this.name;
+        }
+        };
+        const name = person.name;
+        const age = person["age"];
+
+        person.age = 23;
+
+        
+        document.write("<pre>"+ JSON.stringify(person,null,2)+ "</pre>");
+    </script>
+</body>
+</html>
